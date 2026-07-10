@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Annjan
 
-🚀 Data Engineer | Backend Developer | System Design Enthusiast  
+🚀 Data Engineer | Full Stack Developer | System Design Enthusiast  
 
 ---
 
